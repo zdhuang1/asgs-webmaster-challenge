@@ -7,5 +7,7 @@ An event landing page I built for the ASGS webmaster challenge (April 2026). It 
 **Stack:** React · TypeScript · Vite · Sass modules · GitHub Pages
 
 ## Run it
+```bash
 pnpm install
 pnpm dev
+```
